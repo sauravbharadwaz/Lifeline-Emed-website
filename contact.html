@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | Lifeline Emed</title>
+<meta name="description" content="Get in touch with the Lifeline Emed editorial team about submissions, conferences, and collaboration."/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Contact | Lifeline Emed"/>
+<meta property="og:description" content="Questions about submissions, conferences, or collaboration? Reach out to our team."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="assets/config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/site.css" rel="stylesheet"/>
+<script defer src="assets/site.js"></script>
+</head>
+<body class="text-on-surface overflow-x-hidden">
+<div class="grain-overlay"></div>
+<div id="site-nav"></div>
+
+<section class="page-banner pt-40 pb-20 relative">
+<div class="absolute -top-10 right-0 w-[500px] h-[500px] bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="flex items-center space-x-3 text-accent mb-4 fade-in-up visible"><span class="w-8 h-[1px] bg-accent"></span><span class="font-label-md tracking-widest uppercase">Contact</span></div>
+<h1 class="fade-in-up visible font-display-lg text-[clamp(2rem,4vw,3.5rem)] font-extrabold tracking-tight leading-[1.05] max-w-3xl">Let's Advance Research Together</h1>
+<p class="fade-in-up visible stagger-1 text-on-surface-variant font-body-lg max-w-2xl mt-6 leading-relaxed">Questions about submissions, conferences, or collaboration? Reach out to our editorial team — we'd love to hear from you.</p>
+</div>
+</section>
+
+<section class="py-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-5 gap-10">
+<!-- Info -->
+<div class="lg:col-span-2 space-y-6 fade-in-up">
+<a href="mailto:info@lifelineemed.com" class="glass-surface p-6 rounded-2xl border border-white/10 flex items-center gap-4 hover:border-accent/30 transition-all"><span class="material-symbols-outlined text-accent text-2xl">mail</span><div><div class="text-caption text-on-surface-variant uppercase tracking-wider">General</div><div class="font-medium">info@lifelineemed.com</div></div></a>
+<a href="mailto:editor@ajri.org" class="glass-surface p-6 rounded-2xl border border-white/10 flex items-center gap-4 hover:border-accent/30 transition-all"><span class="material-symbols-outlined text-accent text-2xl">description</span><div><div class="text-caption text-on-surface-variant uppercase tracking-wider">Editorial</div><div class="font-medium">editor@ajri.org</div></div></a>
+<a href="mailto:submissions@ajri.org" class="glass-surface p-6 rounded-2xl border border-white/10 flex items-center gap-4 hover:border-accent/30 transition-all"><span class="material-symbols-outlined text-accent text-2xl">send</span><div><div class="text-caption text-on-surface-variant uppercase tracking-wider">Submissions</div><div class="font-medium">submissions@ajri.org</div></div></a>
+<div class="glass-surface p-6 rounded-2xl border border-white/10">
+<div class="flex items-center gap-3 mb-3 text-accent"><span class="material-symbols-outlined">public</span><span class="font-bold uppercase tracking-wider text-sm">Our Offices</span></div>
+<p class="text-on-surface-variant text-body-md mb-2"><span class="text-on-surface font-medium">United States:</span> New York, New Jersey, California, Texas</p>
+<p class="text-on-surface-variant text-body-md mb-2"><span class="text-on-surface font-medium">International:</span> India, Thailand, Portugal</p>
+<p class="text-on-surface-variant text-body-md pt-2 border-t border-white/10 mt-3"><span class="text-on-surface font-medium">Official Journal:</span> American Journal of Research and Innovation (AJRI)</p>
+</div>
+</div>
+
+<!-- Form -->
+<div class="lg:col-span-3 fade-in-up stagger-1">
+<form id="contact-form" class="glass-surface p-8 lg:p-10 rounded-3xl border border-white/10 space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div><label class="block text-caption text-on-surface-variant mb-2 uppercase tracking-wider">Full Name</label><input required type="text" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-sm" placeholder="Your name"/></div>
+<div><label class="block text-caption text-on-surface-variant mb-2 uppercase tracking-wider">Email</label><input required type="email" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-sm" placeholder="you@institution.edu"/></div>
+</div>
+<div><label class="block text-caption text-on-surface-variant mb-2 uppercase tracking-wider">Subject</label><input type="text" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-sm" placeholder="How can we help?"/></div>
+<div><label class="block text-caption text-on-surface-variant mb-2 uppercase tracking-wider">Message</label><textarea required rows="6" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-accent text-sm resize-y" placeholder="Tell us about your research, submission, or inquiry..."></textarea></div>
+<button type="submit" class="btn-primary w-full justify-center">Send Message<span class="material-symbols-outlined text-[20px]">send</span></button>
+<p id="form-status" class="text-center text-accent text-sm hidden">Thanks! This is a demo form — please email us directly at info@lifelineemed.com.</p>
+</form>
+</div>
+</div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var form = document.getElementById('contact-form');
+    var status = document.getElementById('form-status');
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (status) status.classList.remove('hidden');
+      form.reset();
+    });
+  });
+</script>
+</body>
+</html>
